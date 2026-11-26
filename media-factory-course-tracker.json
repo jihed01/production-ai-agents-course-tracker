@@ -1,0 +1,36 @@
+{
+  "format": "media-factory-course-tracker",
+  "schemaVersion": 1,
+  "exportedAt": "2026-11-26T09:21:10.033Z",
+  "data": {
+    "activities": {
+      "module-1-doc-1": {
+        "status": "Completed",
+        "completedAt": "2026-11-26",
+        "notes": "Regression note"
+      },
+      "module-1-doc-2": {
+        "status": "Completed",
+        "completedAt": "2026-11-26"
+      },
+      "homework-1": {
+        "status": "Completed",
+        "completedAt": "2026-11-26"
+      }
+    },
+    "homework": {
+      "homework-1": {
+        "status": "Completed",
+        "notes": "Homework regression note"
+      }
+    },
+    "capstone": {
+      "idea": "Regression capstone"
+    },
+    "milestones": {
+      "proposal": {
+        "done": true
+      }
+    }
+  }
+}
